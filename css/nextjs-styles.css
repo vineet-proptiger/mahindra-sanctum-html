@@ -860,6 +860,10 @@ nav.fixed {
           left: 0;
           width: 100%;
           z-index: 50;
+          transform: translate3d(0, 0, 0);
+          -webkit-backface-visibility: hidden;
+          backface-visibility: hidden;
+          will-change: transform;
           transition: top 0.4s ease;
         }
 
@@ -1365,12 +1369,38 @@ nav.fixed {
           display: block;
         }
 
-        /* Disable full-height overlay so the sky, upper towers, and lake remain 100% visible */
-        .hero-overlay {
-          display: none !important;
-        }
+        /* Full-image left-to-right gradient overlay */
+        /* .hero-overlay {
+          position: absolute;
+          inset: 0;
+          z-index: 2;
+          pointer-events: none;
+          background: linear-gradient(
+            90deg,
+            rgba(7, 43, 74, 0.62) 0%,
+            rgba(4, 30, 52, 0.44) 48%,
+            rgba(4, 30, 52, 0.14) 78%,
+            transparent 100%
+          );
+        } */
 
-        /* Content block — full width by default, constrained on desktop */
+
+        .hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+
+  background: linear-gradient(
+    to right,
+    rgba(7, 43, 74, 0.75) 0%,
+    rgba(4, 30, 52, 0.55) 35%,
+    rgba(4, 30, 52, 0.30) 65%,
+    rgba(4, 30, 52, 0.10) 85%,
+    transparent 100%
+  );
+}
+        /* Content block — full width by default, transparent over .hero-overlay */
         .hero-content {
           position: absolute;
           bottom: 0;
@@ -1379,15 +1409,8 @@ nav.fixed {
           width: 100%;
           max-width: 100%;
           box-sizing: border-box;
-          padding: 24px 52px 24px 44px;
-          background: linear-gradient(
-            90deg,
-            rgba(7, 43, 74, 0.62) 0%,
-            rgba(4, 30, 52, 0.48) 65%,
-            rgba(4, 30, 52, 0.16) 88%,
-            transparent 100%
-          );
-          border-radius: 0 24px 0 0;
+          padding: 24px 52px 28px 44px;
+          background: transparent;
         }
 
         /* Main title */
@@ -1455,11 +1478,9 @@ nav.fixed {
         @keyframes heroPriceBadgeBlink {
           0%, 75% { 
             opacity: 1; 
-            box-shadow: 0 0 16px rgba(205, 158, 75, 0.5), inset 0 0 8px rgba(205, 158, 75, 0.2);
           }
           76%, 100% { 
             opacity: 0; 
-            box-shadow: none; 
           }
         }
 
@@ -1467,16 +1488,15 @@ nav.fixed {
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          gap: 12px;
+          gap: 10px;
           vertical-align: middle;
-          padding: 6px 22px 6px 16px;
-          background: radial-gradient(130% 130% at 50% 30%, #072B4A 0%, #041E33 65%, #021422 100%);
-          border: 1.5px solid #DFB362;
-          border-radius: 9999px;
-          box-shadow: 0 0 16px rgba(205, 158, 75, 0.5), inset 0 0 8px rgba(205, 158, 75, 0.2);
+          padding: 0 2px 6px 2px;
+          background: transparent;
+          border: none;
+          border-bottom: 2px solid #DFB362;
+          border-radius: 0;
+          box-shadow: none;
           animation: heroPriceBadgeBlink 1.4s infinite;
-          backdrop-filter: blur(8px);
-          -webkit-backdrop-filter: blur(8px);
         }
 
         .hero-price-leaf {
@@ -1485,6 +1505,7 @@ nav.fixed {
           object-fit: contain;
           flex-shrink: 0;
           display: inline-block;
+          mix-blend-mode: lighten;
         }
 
         .hero-price-amt {
@@ -1603,9 +1624,12 @@ nav.fixed {
             object-position: center 80%;
           }
           .hero-content {
+            top: 52% !important;
+            bottom: auto !important;
+            transform: translateY(-50%);
             padding: 24px 52px 24px 48px !important;
-            width: fit-content !important;
-            max-width: 720px !important;
+            width: 100% !important;
+            max-width: 100% !important;
           }
         }
 
@@ -1714,9 +1738,9 @@ nav.fixed {
             object-position: center 80%;
           }
           .hero-content {
-            padding: 20px 42px 20px 24px !important;
-            width: fit-content !important;
-            max-width: 660px !important;
+            padding: 36px 42px 24px 28px !important;
+            width: 100% !important;
+            max-width: 100% !important;
           }
         }
 
@@ -1751,6 +1775,9 @@ nav.fixed {
             width: 100% !important;
             object-fit: cover !important;
             object-position: center !important;
+          }
+          .hero-overlay {
+            display: none !important;
           }
           .hero-content {
             position: relative !important;

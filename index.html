@@ -339,14 +339,16 @@
 
         <!-- CTA Row -->
         <div class="hero-cta-row" style="margin-top: 16px;">
-          <button
-            type="button"
-            onclick="openEnquireModal()"
-            class="btn-gold-outline hero-btn-one hero-btn-pill"
-            style="font-size: 14px; padding: 11px 24px; font-weight: 700; text-transform: none; cursor: pointer; display: inline-block;"
+          <a
+            href=""
+            class="btn-gold-outline hero-btn-one hero-btn-pill call-link"
+            style="font-size: 12px; padding: 11px 22px; font-weight: 700; text-transform: uppercase; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;"
           >
-            Download Brochure
-          </button>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            Call Now
+          </a>
 
           <button
             type="button"
@@ -1462,26 +1464,39 @@
       class="py-16 sm:py-20 relative bg-fixed bg-cover bg-center border-b border-gray-100"
     >
       <div class="container mx-auto px-4 md:px-8 relative z-10">
+        <!-- Centered Section Heading -->
+        <div class="text-center mb-10 sm:mb-12" data-aos="fade-up" data-aos-duration="1000">
+          <h2 class="text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-white" style="font-family: var(--font-jost), Montserrat, sans-serif;">
+            About Developer
+          </h2>
+          <div class="flex items-center justify-center mt-3">
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+            <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+          </div>
+        </div>
+
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch max-w-6xl mx-auto">
 
-          <!-- Left — Get In Touch Text Card -->
+          <!-- Left — About Developer Card -->
           <div 
-            class="text-white flex flex-col justify-center p-6 md:p-8 rounded-2xl bg-black/45 backdrop-blur-[3px] border border-white/10 shadow-[0_10px_35px_rgba(0,0,0,0.5)]"
+            class="text-white flex flex-col justify-center p-6 md:p-8 rounded-2xl bg-black/55 backdrop-blur-[4px] border border-white/10 shadow-[0_10px_35px_rgba(0,0,0,0.5)]"
             data-aos="fade-right"
             data-aos-duration="1000"
             data-aos-delay="100"
           >
-            <h2 class="dev-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-white mb-3" style="font-family: var(--font-jost), Montserrat, sans-serif;">
-              Get In Touch
-            </h2>
+            <h3 class="dev-title text-[18px] sm:text-[22px] md:text-[24px] font-semibold leading-tight uppercase tracking-wider text-white mb-3" style="font-family: var(--font-jost), Montserrat, sans-serif;" data-config="DEVELOPER_NAME"></h3>
             <!-- Decorative Line -->
-            <div class="flex items-center justify-start mt-2 mb-6">
+            <div class="flex items-center justify-start mt-1 mb-5">
               <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
               <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
               <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
             </div>
-            <p class="dev-desc text-[19px] text-white font-medium leading-relaxed max-w-md drop-shadow-lg" style="font-family: var(--font-sans); text-shadow: 0 2px 10px rgba(0,0,0,0.5);">
-              Let’s connect and bring your ideas to life. Reach out today for expert guidance, quick responses, and solutions tailored perfectly to your needs.
+            <p class="dev-desc text-[14.5px] sm:text-[15.5px] text-white/95 font-normal leading-relaxed mb-4 text-justify" style="font-family: var(--font-sans);">
+              A part of the prestigious Mahindra Group of Companies, <span data-config="DEVELOPER_NAME"></span> is a real estate firm that builds quality residences, industrial complexes, &amp; even integrated cities. With a presence in 9 cities in India, the company has coupled its innovative technology with sustainable practices to deliver 43 residential projects in India.
+            </p>
+            <p class="text-[14.5px] sm:text-[15.5px] text-white/95 font-normal leading-relaxed text-justify m-0" style="font-family: var(--font-sans);">
+              With <span data-config="PROJECT_NAME"></span>, we are bringing our legacy of excellence to the vibrant heart of <span data-config="MAP_LABEL"></span>. This flagship residential development is thoughtfully crafted to offer a sanctuary of peace amidst urban convenience. Featuring expansive terrace-style decks, cutting-edge smart home automation, and over 30 premium amenities, <span data-config="PROJECT_NAME"></span> redefines contemporary luxury living.
             </p>
           </div>
 

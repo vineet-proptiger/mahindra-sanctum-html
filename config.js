@@ -211,6 +211,8 @@ window._getConfigMap = function () {
   return {
     PROJECT_NAME: pName,
     PROJECT_NAME_UPPER: pName.toUpperCase(),
+    PROJECT_NAME_FIRST_CHAR: pName.charAt(0),
+    PROJECT_NAME_REST: pName.slice(1),
     OVERVIEW_HEADING: "WELCOME TO " + pName.toUpperCase(),
     DEVELOPER_NAME: devName,
     CITY_DISPLAY: pCity,
