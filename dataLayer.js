@@ -41,5 +41,36 @@
     });
   }
 
+  function getLatestUserData() {
+    var dl = window.dataLayer;
+    if (!Array.isArray(dl)) return undefined;
+    for (var i = dl.length - 1; i >= 0; i--) {
+      if (dl[i] && dl[i].user_data) {
+        return dl[i].user_data;
+      }
+    }
+    return undefined;
+  }
+
+  window.ecPhone = function () {
+    var u = getLatestUserData();
+    return u ? (u.phone_number || u.phone) : undefined;
+  };
+
+  window.ecFirstName = function () {
+    var u = getLatestUserData();
+    return u ? ((u.address && u.address.first_name) || u.first_name) : undefined;
+  };
+
+  window.ecLastName = function () {
+    var u = getLatestUserData();
+    return u ? ((u.address && u.address.last_name) || u.last_name) : undefined;
+  };
+
+  window.ecEmail = function () {
+    var u = getLatestUserData();
+    return u ? u.email : undefined;
+  };
+
   window.pushLeadConversion = pushLeadConversion;
 })(window);
