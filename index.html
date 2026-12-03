@@ -563,16 +563,16 @@
             </div>
 
             <div class="relative w-full rounded-lg overflow-hidden cursor-pointer group" style="aspect-ratio: 16/9; background: #eee;" onclick="openLightbox(3)">
-              <img src="" data-config-src="gallery4" alt="Towers Amidst Nature" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <img src="" data-config-src="gallery4" alt="Modern Lounge &amp; Living Space" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
               <div class="absolute bottom-0 left-0 right-0 p-4 flex flex-col justify-end" style="background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.3) 50%, transparent 100%); min-height: 40%;">
-                <h3 class="text-white text-base font-bold tracking-wide" style="font-family: var(--font-jost);">Towers Amidst Nature</h3>
+                <h3 class="text-white text-base font-bold tracking-wide" style="font-family: var(--font-jost);">Modern Lounge &amp; Living Space</h3>
               </div>
             </div>
 
             <div class="relative w-full rounded-lg overflow-hidden cursor-pointer group" style="aspect-ratio: 16/9; background: #eee;" onclick="openLightbox(4)">
-              <img src="" data-config-src="gallery5" alt="Central Courtyard &amp; Pool" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <img src="" data-config-src="gallery5" alt="Elegant Living &amp; Dining Area" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
               <div class="absolute bottom-0 left-0 right-0 p-4 flex flex-col justify-end" style="background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.3) 50%, transparent 100%); min-height: 40%;">
-                <h3 class="text-white text-base font-bold tracking-wide" style="font-family: var(--font-jost);">Central Courtyard &amp; Pool</h3>
+                <h3 class="text-white text-base font-bold tracking-wide" style="font-family: var(--font-jost);">Elegant Living &amp; Dining Area</h3>
               </div>
             </div>
 
@@ -663,12 +663,12 @@
               <img
                 src=""
                 data-config-src="gallery4"
-                alt="Towers Amidst Nature"
+                alt="Modern Lounge &amp; Living Space"
                 class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />
               <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-5">
                 <h4 class="text-white text-[16px] font-bold tracking-wide" style="font-family: var(--font-jost);">
-                  Towers Amidst Nature
+                  Modern Lounge &amp; Living Space
                 </h4>
               </div>
             </div>
@@ -681,12 +681,12 @@
               <img
                 src=""
                 data-config-src="gallery5"
-                alt="Central Courtyard &amp; Pool"
+                alt="Elegant Living &amp; Dining Area"
                 class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />
               <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-5">
                 <h4 class="text-white text-[16px] font-bold tracking-wide" style="font-family: var(--font-jost);">
-                  Central Courtyard &amp; Pool
+                  Elegant Living &amp; Dining Area
                 </h4>
               </div>
             </div>
@@ -1361,19 +1361,19 @@
           <div class="flex justify-center items-center">
             <button 
               type="button"
-              id="tabBtnMaster"
-              onclick="switchPlanTab('master')"
+              id="tabBtnFloor"
+              onclick="switchPlanTab('floor')"
               class="px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#CD9E4B] bg-[#072B4A] text-white"
             >
-              Master Plan
+              Floor Plan
             </button>
             <button 
               type="button"
-              id="tabBtnFloor"
-              onclick="switchPlanTab('floor')"
+              id="tabBtnMaster"
+              onclick="switchPlanTab('master')"
               class="px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#CD9E4B] bg-transparent text-[#072B4A]"
             >
-              Floor Plan
+              Master Plan
             </button>
           </div>
         </div>
@@ -1381,8 +1381,8 @@
         <!-- Tab Content -->
         <div class="max-w-[1100px] mx-auto">
           
-          <!-- Master Plan Tab -->
-          <div id="planContentMaster" class="w-full max-w-[850px] mx-auto bg-white rounded-md overflow-hidden shadow-[0_5px_15px_rgba(0,0,0,0.1)] p-4 sm:p-5" data-aos="zoom-in" data-aos-duration="1000">
+          <!-- Master Plan Tab (Hidden by default) -->
+          <div id="planContentMaster" style="display: none;" class="w-full max-w-[850px] mx-auto bg-white rounded-md overflow-hidden shadow-[0_5px_15px_rgba(0,0,0,0.1)] p-4 sm:p-5" data-aos="zoom-in" data-aos-duration="1000">
             <div 
               onclick="openEnquireModal()"
               class="cursor-pointer block relative overflow-hidden group bg-[#fdfbf7] rounded border border-gray-100"
@@ -1404,8 +1404,8 @@
 
           </div>
 
-          <!-- Floor Plans Tab (Hidden by default) -->
-          <div id="planContentFloor" style="display: none;">
+          <!-- Floor Plans Tab -->
+          <div id="planContentFloor">
             <div id="planFloorGrid" class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-[820px] mx-auto">
               
               <div class="bg-white rounded-md overflow-hidden shadow-[0_5px_15px_rgba(0,0,0,0.1)] transition-transform hover:-translate-y-1" data-aos="fade-up" data-aos-duration="1000">
@@ -1466,13 +1466,15 @@
       <div class="container mx-auto px-4 md:px-8 relative z-10">
         <!-- Centered Section Heading -->
         <div class="text-center mb-10 sm:mb-12" data-aos="fade-up" data-aos-duration="1000">
-          <h2 class="text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-white" style="font-family: var(--font-jost), Montserrat, sans-serif;">
-            About Developer
-          </h2>
-          <div class="flex items-center justify-center mt-3">
-            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
-            <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
-            <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+          <div class="inline-block px-8 py-3.5 rounded-2xl bg-black/50 backdrop-blur-md border border-white/15 shadow-[0_8px_28px_rgba(0,0,0,0.35)]">
+            <h2 class="text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight uppercase tracking-wider text-white" style="font-family: var(--font-jost), Montserrat, sans-serif;">
+              About Developer
+            </h2>
+            <div class="flex items-center justify-center mt-2.5">
+              <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+              <div class="w-2 h-2 rounded-full bg-[#CD9E4B] mx-3"></div>
+              <div class="w-16 h-[1px] bg-[#CD9E4B]"></div>
+            </div>
           </div>
         </div>
 
@@ -2101,13 +2103,13 @@
         const floorContent = document.getElementById("planContentFloor");
 
         if (tab === "master") {
-          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#CD9E4B] bg-[#072B4A] text-white";
-          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#CD9E4B] bg-transparent text-[#072B4A]";
+          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#CD9E4B] bg-[#072B4A] text-white";
+          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#CD9E4B] bg-transparent text-[#072B4A]";
           if (masterContent) masterContent.style.display = "block";
           if (floorContent) floorContent.style.display = "none";
         } else {
-          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#CD9E4B] bg-[#072B4A] text-white";
-          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#CD9E4B] bg-transparent text-[#072B4A]";
+          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#CD9E4B] bg-[#072B4A] text-white";
+          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#CD9E4B] bg-transparent text-[#072B4A]";
           if (masterContent) masterContent.style.display = "none";
           if (floorContent) floorContent.style.display = "block";
         }
