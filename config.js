@@ -28,7 +28,7 @@ window.PROJECT_LAND_AREA = "4.2 Acres";
 window.PROJECT_LAUNCH_DATE = "May 2026";
 window.PROJECT_TOWERS = "Towers E, F & G";
 window.PROJECT_STATUS = "New Launch";
-window.RERA_NO = "Coming Soon";
+window.RERA_NO = "PM1264042600425";
 
 // Unit Configurations (Pricing & Floor Plans)
 window.UNIT_1_TYPE = "2 BHK";
