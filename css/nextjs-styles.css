@@ -1828,7 +1828,7 @@ nav.fixed {
             display: none !important;
           }
           .hero-title {
-            font-size: clamp(18px, 5vw, 21px) !important;
+            font-size: clamp(19px, 5.3vw, 22px) !important;
             font-weight: 600 !important;
             color: #072B4A !important;
             text-shadow: none !important;
@@ -1836,7 +1836,7 @@ nav.fixed {
             line-height: 1.2 !important;
           }
           .hero-subtitle {
-            font-size: 13.5px !important;
+            font-size: 16px !important;
             font-weight: 600 !important;
             color: #072B4A !important;
             text-shadow: none !important;
@@ -1890,7 +1890,7 @@ nav.fixed {
             stroke: #DFB362 !important;
           }
           .hero-bullet-text {
-            font-size: 12.5px !important;
+            font-size: 16px !important;
             font-weight: 600 !important;
             color: #072B4A !important;
             line-height: 1.35 !important;
@@ -1916,7 +1916,7 @@ nav.fixed {
             overflow: hidden !important;
           }
           .hero-price-title {
-            font-size: 10.5px !important;
+            font-size: 13px !important;
             font-weight: 700 !important;
             color: #DFB362 !important;
             letter-spacing: 0.06em !important;
@@ -1943,7 +1943,7 @@ nav.fixed {
             height: 20px !important;
           }
           .hero-price-badge .hero-price-amt {
-            font-size: 19px !important;
+            font-size: 21px !important;
             font-weight: 800 !important;
             color: #ffffff !important;
             letter-spacing: 0.02em !important;
@@ -1962,7 +1962,7 @@ nav.fixed {
             justify-content: center !important;
             text-align: center !important;
             padding: 13px 16px !important;
-            font-size: 13.5px !important;
+            font-size: 16px !important;
             font-weight: 700 !important;
             white-space: normal !important;
             border-radius: 50px !important;
