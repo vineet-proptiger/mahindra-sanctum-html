@@ -41,7 +41,7 @@ window.UNIT_2_TITLE = "3 BHK Residence";
 window.UNIT_2_SIZE = "On Request";
 window.UNIT_2_PRICE = "Ask For Price";
 
-window.MAP_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3116.1816435098326!2d73.8089392!3d18.6294055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9884eaf0485%3A0x116f6d7a51f6c3eb!2sMahindra%20Lifespaces%20Pimpri%20Pune!5e1!3m2!1sen!2sin!4v1782205881875!5m2!1sen!2sin";
+window.MAP_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.7701456801765!2d73.8089392!3d18.6294055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9884eaf0485%3A0x116f6d7a51f6c3eb!2sMahindra%20Lifespaces%20Pimpri%20Pune!5e0!3m2!1sen!2sin!4v1796298866182!5m2!1sen!2sin";
 window.MAP_LABEL = "Pimpri, Pune";
 
 window.SHEET_NAME = "pune";
@@ -350,7 +350,7 @@ window.applyProjectConfig = function () {
   // Sync Google Map Embed URL
   if (window.MAP_EMBED_URL) {
     const mapFrame = document.querySelector("#location iframe");
-    if (mapFrame && mapFrame.src !== window.MAP_EMBED_URL) {
+    if (mapFrame && mapFrame.getAttribute("src") !== window.MAP_EMBED_URL) {
       mapFrame.src = window.MAP_EMBED_URL;
     }
   }
@@ -419,7 +419,7 @@ if (typeof document !== "undefined") {
       else if (el.id === "developer" && _earlyImgs.developerBg) el.style.backgroundImage = `url('${_earlyImgs.developerBg}')`;
       else if (el.id === "privacyHeroBanner" && _earlyImgs.banner1) el.style.backgroundImage = `url('${_earlyImgs.banner1}')`;
       else if (el.tagName === "FOOTER" && _earlyImgs.footerBg) el.style.backgroundImage = `url('${_earlyImgs.footerBg}')`;
-      else if (el.tagName === "IFRAME" && window.MAP_EMBED_URL && el.closest && el.closest("#location") && el.src !== window.MAP_EMBED_URL) {
+      else if (el.tagName === "IFRAME" && window.MAP_EMBED_URL && el.closest && el.closest("#location") && el.getAttribute("src") !== window.MAP_EMBED_URL) {
         el.src = window.MAP_EMBED_URL;
       }
     }
